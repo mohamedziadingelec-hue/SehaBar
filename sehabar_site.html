@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SehaBar — رعاية المرضى</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7fbff;--card:#ffffff;--accent:#0b7a63;--muted:#5b6b7a}
+    *{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef6f3);color:#102a43;direction:rtl}
+    .container{max-width:980px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#2aa38b);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:12px 0 0;color:var(--muted)}
+    main{margin-top:22px;background:var(--card);padding:22px;border-radius:14px;box-shadow:0 6px 18px rgba(10,30,45,0.06)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .card{padding:14px;border-radius:10px;background:#fff}
+    .cta{display:flex;flex-direction:column;gap:10px}
+    .btn{display:inline-block;padding:12px 16px;border-radius:10px;text-decoration:none;text-align:center;font-weight:600}
+    .btn.primary{background:var(--accent);color:#fff}
+    .btn.ghost{background:transparent;border:1px solid #d7e7e2;color:var(--accent)}
+    ul{padding-left:18px;margin:8px 0}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start}.brand{gap:10px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SB</div>
+        <div>
+          <h1>SehaBar — رعاية المرضى</h1>
+          <p class="lead">منصة رقمية وميدانية لربط المرضى بمقدمي الخدمات الصحية والمتابعة المنزلية بسهولة وأمان.</p>
+        </div>
+      </div>
+      <nav>
+        <a class="btn ghost" href="#contact">تواصل معنا</a>
+        <a class="btn primary" href="#invest">انضم كمستثمر</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="grid">
+        <section>
+          <div class="card">
+            <h2>عن المشروع</h2>
+            <p>SehaBar منصة مدمجة تهدف إلى تحسين رعاية المرضى عبر تنسيق الزيارات الطبية، المتابعة المنزلية، وإدارة بيانات الرعاية بطريقة آمنة وسهلة الاستخدام. تتيح التطبيق والتنسيق الميداني لتسريع الاستجابة وتحسين جودة الخدمة الصحية.</p>
+            <h3>الخدمات</h3>
+            <ul>
+              <li>تسجيل المريض والمتابعة الصحية عن بعد</li>
+              <li>ربط مواعيد مع مزودي الرعاية والعيادات</li>
+              <li>تنسيق الزيارات المنزلية وتوثيق الحالة</li>
+            </ul>
+            <h3 id="invest">لماذا الاستثمار</h3>
+            <ul>
+              <li>نمو حاجة الرعاية المنزلية في الجزائر</li>
+              <li>حل يجمع بين التكنولوجيا والعمل الميداني</li>
+              <li>خطط توسيع مستقبلية (iOS، تكامل عيادات)</li>
+            </ul>
+          </div>
+
+          <div style="margin-top:14px" class="card">
+            <h2>خطة التنفيذ (نسخة أولية)</h2>
+            <ol>
+              <li>تطوير MVP لتطبيق Android ولوحة إدارة</li>
+              <li>اختبار ميداني مع مراكز محلية</li>
+              <li>إطلاق أول حملة تسويقية محلية</li>
+            </ol>
+          </div>
+        </section>
+
+        <aside>
+          <div class="card">
+            <h3>ملخص التمويل المطلوب</h3>
+            <p>المبلغ المقترح كبداية: <strong>6,000,000 دج</strong> لتغطية التطوير، التشغيـل، والتجهيزات الميدانية.</p>
+            <div style="margin-top:10px" class="cta">
+              <a class="btn primary" href="mailto:info@sehabar.dz?subject=استثمار%20SehaBar">أرسل اقتراح استثماري</a>
+              <a class="btn ghost" href="#contact">اطلب مزيد من التفاصيل</a>
+            </div>
+          </div>
+
+          <div style="margin-top:14px" class="card" id="contact">
+            <h3>تواصل</h3>
+            <p>البريد: <a href="mailto:info@sehabar.dz">info@sehabar.dz</a><br>الهاتف: +213 666 000 000<br>المدينة: سوق أهراس، الجزائر</p>
+          </div>
+        </aside>
+      </div>
+
+      <footer>
+        © SehaBar — كل الحقوق محفوظة
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
